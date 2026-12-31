@@ -1,8 +1,16 @@
-streamlit
-tensorflow
+# Model and data
+torch
+torchvision
 numpy
 pillow
+scikit-learn
 matplotlib
+joblib
+kagglehub
 
+# Web app
+streamlit
 
-hello
+# Jupyter kernel and progress bars
+ipykernel
+ipywidgets
